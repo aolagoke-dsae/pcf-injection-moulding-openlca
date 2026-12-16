@@ -1,0 +1,4 @@
+olca-ipc>=2,<3
+numpy
+pandas
+matplotlib
